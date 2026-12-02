@@ -20,7 +20,7 @@ import { MapPin } from "lucide-react";
  *    sama (lokasi akad = resepsi).
  */
 
-const MAPS_URL = "https://maps.app.goo.gl/QJa58BLKQVhLnRwJ8";
+const MAPS_URL = "https://maps.app.goo.gl/cA8oFPWCwgbk6ei77";
 
 /** Tombol Google Maps — anchor ke peta lokasi */
 function MapsButton() {
@@ -55,11 +55,11 @@ export function EventSection() {
         className="absolute top-[18%] left-0 z-[1] -translate-x-[48%]"
       >
         <Image
-          src="/images/dani.png"
+          src="/images/Media/agusp2.png"
           alt=""
           width={942}
           height={1046}
-          className="h-[83vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
+          className="h-[99vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
         />
     </div>
       {/* Foto mempelai wanita dekoratif — kanan, setengah keluar frame */}
@@ -68,11 +68,11 @@ export function EventSection() {
         className="absolute top-[18%] right-0 z-[1] translate-x-[48%]"
       >
         <Image
-          src="/images/rika.png"
+          src="/images/Media/ainip2.png"
           alt=""
           width={960}
           height={1170}
-          className="h-[83vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
+          className="h-[99vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
         />
     </div>
       {/* Cahaya lembut di tengah */}
@@ -110,15 +110,13 @@ export function EventSection() {
                 Akad
               </h3>
               <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.18em] text-[#3a4a78]">
-                Sabtu, 09 Januari 2027
+                Sabtu 12 Desember 2026
               </p>
               <p className="mt-1.5 text-sm font-semibold text-[#1c2a52]">
-                10.00 &ndash; selesai
+                08.00 &ndash; 10.00
               </p>
               <p className="mt-2 text-[11px] font-medium leading-relaxed text-[#3a4a78]">
-                Jl. Rimbo Tarok Gunung Sarik.
-                <br />
-                Kuranji Padang
+                Jl.Kuala Teuku Umar, Sumber Tani Batu-bara.
               </p>
               <MapsButton />
             </div>
@@ -141,15 +139,13 @@ export function EventSection() {
                 Resepsi
               </h3>
               <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.18em] text-[#3a4a78]">
-                Minggu, 10 Januari 2027
+                Sabtu 12 Desember 2026
               </p>
               <p className="mt-1.5 text-sm font-semibold text-[#1c2a52]">
-                10.00 &ndash; 18.00
+                10.00 &ndash; 22.00
               </p>
               <p className="mt-2 text-[11px] font-medium leading-relaxed text-[#3a4a78]">
-                Jl. Rimbo Tarok Gunung Sarik.
-                <br />
-                Kuranji Padang
+                Jl.Kuala Teuku Umar, Sumber Tani Batu-bara.
               </p>
               <MapsButton />
             </div>
