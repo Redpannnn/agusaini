@@ -56,11 +56,11 @@ export function ClosingSection() {
         className="absolute top-[18%] left-0 z-[1] -translate-x-[48%]"
       >
         <Image
-          src="/images/dani.png"
+          src="/images/Media/agusp2.png"
           alt=""
           width={942}
           height={1046}
-          className="h-[83vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
+          className="h-[99vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
         />
       </div>
       {/* Foto mempelai wanita dekoratif — kanan, setengah keluar frame */}
@@ -69,11 +69,11 @@ export function ClosingSection() {
         className="absolute top-[18%] right-0 z-[1] translate-x-[48%]"
       >
         <Image
-          src="/images/rika.png"
+          src="/images/Media/ainip2.png"
           alt=""
           width={960}
           height={1170}
-          className="h-[83vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
+          className="h-[99vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] md:h-[88.5vh]"
         />
       </div>
       {/* Cahaya lembut di tengah */}
@@ -114,13 +114,13 @@ export function ClosingSection() {
 
         {/* Dani & Rika — font latin (script), warna biru tua */}
         <p className="anim-fade-up mt-3 font-script text-5xl leading-[1.1] text-[#132B66] [animation-delay:400ms] sm:text-6xl">
-          Dani &amp; Rika
+          Agus &amp; Aini
         </p>
       </div>
 
       {/* Celebrate with MemoraA + sosmed — ditempel ke batas bawah page */}
       <div className="anim-fade-up absolute inset-x-0 bottom-0 z-10 flex flex-col items-center gap-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] [animation-delay:600ms]">
-        <p className="text-[10px] font-semibold uppercase tracking-[0.34em] text-black">
+        <p className="text-[9px] font-semibold uppercase tracking-[0.34em] text-black">
           Celebrate with MemoraA
         </p>
         <div className="flex items-center justify-center gap-5">
