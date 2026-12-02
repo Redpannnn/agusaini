@@ -53,8 +53,8 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
       id={isOpening ? "opening" : "cover"}
       aria-label={
         isOpening
-          ? "Pembuka undangan pernikahan Dani dan Rika"
-          : "Sampul undangan pernikahan Dani dan Rika"
+          ? "Pembuka undangan pernikahan Agus dan Aini"
+          : "Sampul undangan pernikahan Agus dan Aini"
       }
       className="relative flex min-h-dvh flex-col overflow-hidden text-white"
     >
@@ -72,8 +72,8 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
       {/* Foto mempelai pria - setengah keluar frame kiri (di atas foto kanan) */}
       <div className="anim-fade-in absolute top-[21%] left-0 z-[11] -translate-x-[48%] [animation-delay:500ms]">
         <Image
-          src="/images/dani.png"
-          alt="Foto mempelai pria, Dani"
+          src="/images/Agus.png"
+          alt="Foto mempelai pria, Agus"
           width={942}
           height={1046}
           priority
@@ -84,8 +84,8 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
       {/* Foto mempelai wanita - setengah keluar frame kanan (di belakang foto kiri) */}
       <div className="anim-fade-in absolute top-[21%] right-0 z-10 translate-x-[48%] [animation-delay:650ms]">
         <Image
-          src="/images/rika.png"
-          alt="Foto mempelai wanita, Rika"
+          src="/images/aini.png"
+          alt="Foto mempelai wanita, Aini"
           width={960}
           height={1170}
           priority
@@ -105,7 +105,7 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
           The Wedding Of
         </p>
         <h1 className="anim-fade-down mt-4 font-script text-5xl leading-[1.15] text-white sm:text-6xl md:text-7xl [animation-delay:250ms]">
-          Dani &amp; Rika
+          Agus &amp; Aini
         </h1>
         <p className="anim-fade-down mt-4 text-[11px] font-light tracking-[0.32em] uppercase text-white/85 sm:text-sm [animation-delay:400ms]">
           Minggu, 10 Januari 2026
@@ -147,7 +147,7 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
           <button
             type="button"
             onClick={onOpen}
-            aria-label="Buka undangan pernikahan Dani dan Rika"
+            aria-label="Buka undangan pernikahan Agus dan Aini"
             className="mt-7 mb-[max(3rem,env(safe-area-inset-bottom))] inline-block cursor-pointer rounded-full border border-white/40 bg-white/10 px-10 py-3.5 text-xs font-medium tracking-[0.3em] uppercase backdrop-blur-sm transition-all duration-300 hover:border-white/70 hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-offset-4 focus-visible:outline-white/70"
           >
             Buka Undangan
