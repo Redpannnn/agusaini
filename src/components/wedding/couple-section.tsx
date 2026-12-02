@@ -9,31 +9,28 @@ import Image from "next/image";
  *  1. Gambar Bismillah
  *  2. Kalimat "Maha Suci Allah ..."
  *  3. Kartu mempelai pria (putih 85%) → foto capsule → nama (font latin)
- *     → "Putra dari ..."
+ *     → tombol Instagram → "Putra dari ..."
  *  4. Simbol "&" (warna putih)
- *  5. Kartu mempelai wanita → foto capsule → nama → "Putri dari ..."
- *
- * Latar: gradasi biru tua polos (tanpa foto dekoratif). Outline/ring
- * capsule foto mempelai memakai warna biru tua (bukan emas). Nama
- * mempelai pria dibuat satu baris di phone view. Di batas atas section
- * ada gradien brush dari navy gelap (#0A183F, sama dengan dasar bawah
- * section 2) menuju transparan supaya menyatu mulus.
+ *  5. Kartu mempelai wanita → foto capsule → nama → tombol Instagram → "Putri dari ..."
  */
 
 type PersonCardProps = {
   photo: string;
   photoAlt: string;
   name: string;
+  /** Link profil Instagram mempelai */
+  instagramUrl?: string;
   /** Label gender: "Putra dari" / "Putri dari" */
   childLabel: string;
   parentsLine: string;
 };
 
-/** Kartu satu mempelai: foto dalam bingkai capsule + nama + garis orang tua */
+/** Kartu satu mempelai: foto dalam bingkai capsule + nama + tombol IG + garis orang tua */
 function PersonCard({
   photo,
   photoAlt,
   name,
+  instagramUrl,
   childLabel,
   parentsLine,
 }: PersonCardProps) {
@@ -63,10 +60,40 @@ function PersonCard({
         {name}
       </h3>
 
+      {/* Button Instagram */}
+      {instagramUrl && (
+        <div className="mt-2.5 flex justify-center">
+          <a
+            href={instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Instagram ${name}`}
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#132B66]/25 bg-[#132B66]/10 px-3.5 py-1 text-[11px] font-medium tracking-wide text-[#132B66] transition-all duration-200 hover:bg-[#132B66] hover:text-white active:scale-95 sm:text-xs"
+          >
+            {/* Ikon Instagram SVG */}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="h-3.5 w-3.5"
+            >
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      )}
+
       {/* Garis pemisah kecil — warna biru tua */}
       <span
         aria-hidden
-        className="mx-auto mt-3 block h-px w-16 bg-[linear-gradient(90deg,transparent,rgba(19,43,102,0.85),transparent)]"
+        className="mx-auto mt-3.5 block h-px w-16 bg-[linear-gradient(90deg,transparent,rgba(19,43,102,0.85),transparent)]"
       />
 
       {/* Keterangan orang tua */}
@@ -85,11 +112,10 @@ export function CoupleSection() {
   return (
     <section
       id="couple"
-      aria-label="Profil mempelai Ismail dan Rika Mariska"
+      aria-label="Profil mempelai Agussalim dan Nur Aini"
       className="relative flex min-h-dvh flex-col items-center overflow-hidden px-5 py-16 text-white sm:px-6 sm:py-20"
     >
       {/* === Latar (gradasi biru tua polos, tanpa foto dekoratif) === */}
-      {/* Gradasi biru dasar */}
       <div
         aria-hidden
         className="absolute inset-0 bg-[linear-gradient(180deg,#2B51B0_0%,#1E3B8C_36%,#132B66_68%,#0A183F_100%)]"
@@ -101,8 +127,7 @@ export function CoupleSection() {
         className="pointer-events-none absolute top-[44%] left-1/2 z-[2] h-[52vh] w-[88vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(78,124,236,0.28),rgba(78,124,236,0)_75%)]"
       />
 
-      {/* Gradien brush di batas atas — menyatu dengan dasar gelap section 2.
-          Diperpanjang & lebih halus agar perpindahan navy→biru terlihat menyatu. */}
+      {/* Gradien brush di batas atas */}
       <div
         aria-hidden
         className="pointer-events-none absolute inset-x-0 top-0 z-[3] h-[42vh] bg-[linear-gradient(180deg,#0A183F_0%,rgba(10,24,63,0.94)_18%,rgba(10,24,63,0.7)_38%,rgba(10,24,63,0.35)_62%,rgba(10,24,63,0.1)_82%,rgba(10,24,63,0)_100%)]"
@@ -138,6 +163,7 @@ export function CoupleSection() {
             photo="/images/Media/agusb2.jpg"
             photoAlt="Foto mempelai pria, Agussalim"
             name="Agussalim"
+            instagramUrl="https://www.instagram.com/agussalim_0893?lqvp=MnRnamN5ajBsZjU1"
             childLabel="Putra dari"
             parentsLine="Bapak Ucok Bakrie Arauf & Ibu Nuraidah"
           />
@@ -156,6 +182,7 @@ export function CoupleSection() {
             photo="/images/Media/ainib2.jpg"
             photoAlt="Foto mempelai wanita, Nur Aini"
             name="Nur Aini"
+            instagramUrl="https://www.instagram.com/nrainiix?bqrl=MTB"
             childLabel="Putri dari"
             parentsLine="Bapak Samsul Aswar & Ibu Nilawati BR Manurung"
           />
