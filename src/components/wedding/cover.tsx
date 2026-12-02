@@ -72,24 +72,24 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
       {/* Foto mempelai pria - setengah keluar frame kiri (di atas foto kanan) */}
       <div className="anim-fade-in absolute top-[15%] left-0 z-[11] -translate-x-[48%] [animation-delay:500ms]">
         <Image
-          src="/images/Media/Agus.png"
+          src="/images/Media/agusp2.png"
           alt="Foto mempelai pria, Agus"
           width={942}
           height={1046}
           priority
-          className="h-[95vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] [mask-image:linear-gradient(to_bottom,black_0%,black_70%,transparent_97%)] md:h-[88.5vh]"
+          className="h-[99vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] [mask-image:linear-gradient(to_bottom,black_0%,black_70%,transparent_97%)] md:h-[88.5vh]"
         />
       </div>
 
       {/* Foto mempelai wanita - setengah keluar frame kanan (di belakang foto kiri) */}
       <div className="anim-fade-in absolute top-[15%] right-0 z-10 translate-x-[48%] [animation-delay:650ms]">
         <Image
-          src="/images/Media/aini.png"
+          src="/images/Media/ainip2.png"
           alt="Foto mempelai wanita, Aini"
           width={960}
           height={1170}
           priority
-          className="h-[95vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] [mask-image:linear-gradient(to_bottom,black_0%,black_70%,transparent_97%)] md:h-[88.5vh]"
+          className="h-[99vh] w-auto max-w-none object-contain [filter:saturate(0.92)_brightness(0.88)] [mask-image:linear-gradient(to_bottom,black_0%,black_70%,transparent_97%)] md:h-[88.5vh]"
         />
       </div>
 
