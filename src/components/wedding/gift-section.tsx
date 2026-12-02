@@ -27,15 +27,15 @@ type GiftItem = {
 const GIFTS: GiftItem[] = [
   {
     type: "E-Wallet",
-    bank: "SeaBank",
-    name: "Muhamad Ismail Mardani",
+    bank: "Dana",
+    name: "Nur Aini",
     number: "901542696786",
   },
   {
     type: "Nomor Rekening",
-    bank: "Mandiri",
-    name: "Rika Mariska MY",
-    number: "1330029459138",
+    bank: "BRI",
+    name: "Agussalim",
+    number: "5384 0105 6034 531",
   },
 ];
 
