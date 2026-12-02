@@ -25,16 +25,16 @@ const amiri = Amiri({
 });
 
 export const metadata: Metadata = {
-  title: "The Wedding of Dani & Rika",
+  title: "The Wedding of Agus & Aini",
   description:
-    "Undangan pernikahan Dani & Rika — Sabtu, 09 Januari 2027. Kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.",
+    "Undangan pernikahan Agus & Aini — Sabtu, 12 Desember 2026. Kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.",
   icons: {
     icon: "/favicon.svg",
   },
   openGraph: {
-    title: "The Wedding of Dani & Rika",
+    title: "The Wedding of Agus & Aini",
     description:
-      "Sabtu, 09 Januari 2027 — Buka undangan untuk melihat detail acara.",
+      "Sabtu, 12 Desember 2026 — Buka undangan untuk melihat detail acara.",
     type: "website",
   },
 };
