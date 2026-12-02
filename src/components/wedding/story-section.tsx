@@ -32,7 +32,7 @@ const STORIES: Story[] = [
   {
     index: "01",
     title: "Perkenalan",
-    meta: "20 April 2026",
+    meta: "13 Agustus 2023",
     body:
       "Tidak ada yang terjadi secara kebetulan di dunia ini, semua sudah diatur dengan sangat indah oleh Allah SWT. Kami tidak pernah menyangka, perkenalan singkat itu menumbuhkan rasa saling suka. Dari obrolan sederhana, perhatian kecil yang akhirnya kami merasakan saling nyaman, rasa sayang dan rasa ingin saling memiliki.",
     delay: "[animation-delay:100ms]",
@@ -40,6 +40,7 @@ const STORIES: Story[] = [
   {
     index: "02",
     title: "Lamaran",
+    meta: "29 Maret 2026",
     body:
       "Tidak ada acara khusus untuk yang namanya sebuah lamaran. Komitmen itu dimulai dengan pertemuan dengan keluarga besar, dan saling mengungkapkan keinginan untuk melangkah bersama di kehidupan yang akan datang.",
     delay: "[animation-delay:200ms]",
@@ -47,9 +48,9 @@ const STORIES: Story[] = [
   {
     index: "03",
     title: "Acara Resepsi",
-    meta: "Padang, 9 Januari",
+    meta: "12 Desember 2026",
     body:
-      "Perjalanan yang tentunya tidak selamanya mudah dan indah, penuh perjuangan untuk saling percaya, untuk saling jaga, dan berjanji untuk selalu bersama dalam berbagai kondisi. Akhirnya sampailah kami di gerbang besar kehidupan Rumah Tangga. Padang tanggal 9 Januari kami pilih untuk mengikat janji suci itu. Kami mengundang bapak/ibu untuk turut serta memberikan Do'a Restu untuk perjalanan kami.",
+      "Perjalanan yang tentunya tidak selamanya mudah dan indah, penuh perjuangan untuk saling percaya, untuk saling jaga, dan berjanji untuk selalu bersama dalam berbagai kondisi. Akhirnya sampailah kami di gerbang besar kehidupan Rumah Tangga. Pada tanggal 12 Desember 2026 kami pilih untuk mengikat janji suci itu. Kami mengundang bapak/ibu untuk turut serta memberikan Do'a Restu untuk perjalanan kami.",
     delay: "[animation-delay:300ms]",
   },
 ];
