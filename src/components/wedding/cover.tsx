@@ -72,7 +72,7 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
       {/* Foto mempelai pria - setengah keluar frame kiri (di atas foto kanan) */}
       <div className="anim-fade-in absolute top-[21%] left-0 z-[11] -translate-x-[48%] [animation-delay:500ms]">
         <Image
-          src="/images/Agus.png"
+          src="/images/Media/Agus.png"
           alt="Foto mempelai pria, Agus"
           width={942}
           height={1046}
@@ -84,7 +84,7 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
       {/* Foto mempelai wanita - setengah keluar frame kanan (di belakang foto kiri) */}
       <div className="anim-fade-in absolute top-[21%] right-0 z-10 translate-x-[48%] [animation-delay:650ms]">
         <Image
-          src="/images/aini.png"
+          src="/images/Media/aini.png"
           alt="Foto mempelai wanita, Aini"
           width={960}
           height={1170}
