@@ -135,11 +135,11 @@ export function CoupleSection() {
         {/* 3. Kartu mempelai pria */}
         <div className="anim-fade-up mt-9 w-full [animation-delay:300ms]">
           <PersonCard
-            photo="/images/ismail-foto.jpg"
-            photoAlt="Foto mempelai pria, Muhamad Ismail Mardani"
-            name="Muhamad Ismail Mardani"
+            photo="/images/Media/agusb2.jpg"
+            photoAlt="Foto mempelai pria, Agussalim"
+            name="Agussalim"
             childLabel="Putra dari"
-            parentsLine="Bapak Suleman (Alm) & Ibu Sumarni"
+            parentsLine="Bapak Ucok Bakrie Arauf & Ibu Nuraidah"
           />
         </div>
 
@@ -153,11 +153,11 @@ export function CoupleSection() {
         {/* 5. Kartu mempelai wanita */}
         <div className="anim-fade-up w-full [animation-delay:500ms]">
           <PersonCard
-            photo="/images/rika-mariska-foto.jpg"
-            photoAlt="Foto mempelai wanita, Rika Mariska MY"
-            name="Rika Mariska MY"
+            photo="/images/Media/ainib2.jpg"
+            photoAlt="Foto mempelai wanita, Nur Aini"
+            name="Nur Aini"
             childLabel="Putri dari"
-            parentsLine="Bapak Muhammad Yamir (Alm) & Ibu Hasnah"
+            parentsLine="Bapak Samsul Aswar & Ibu Nilawati BR Manurung"
           />
         </div>
       </div>
