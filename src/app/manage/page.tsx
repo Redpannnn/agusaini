@@ -41,7 +41,7 @@ type Guest = {
 };
 
 /** Link undangan (dengan code tamu) */
-const INVITE_BASE = typeof window !== "undefined" ? window.location.origin : "https://danirika.memoraa-invitation.my.id";
+const INVITE_BASE = typeof window !== "undefined" ? window.location.origin : "https://agusaini.memoraa-invitation.my.id";
 // Untuk dev lokal, ganti ke window.location.origin:
 // const INVITE_BASE = typeof window !== "undefined" ? window.location.origin : "";
 
@@ -49,7 +49,7 @@ const INVITE_BASE = typeof window !== "undefined" ? window.location.origin : "ht
 function buildInviteText(name: string, code: string): string {
   return `Assalamualaikum Wr. Wb.
 
-Dengan memohon Rahmat Dan Ridha Allah SWT, Dan tanpa mengurangi rasa hormat kami, melalui media sosial ini, kami "Dani & Rika" mengundang Bapak/Ibu/Sdr/i ${name} untuk hadir di acara pernikahan kami.
+Dengan memohon Rahmat Dan Ridha Allah SWT, Dan tanpa mengurangi rasa hormat kami, melalui media sosial ini, kami "Agus & Aini" mengundang Bapak/Ibu/Sdr/i ${name} untuk hadir di acara pernikahan kami.
 
 Silakan buka undangan digital kami:
 ${INVITE_BASE}/?to=${code}
@@ -264,7 +264,7 @@ export default function ManagePage() {
             Kelola Tamu Undangan
           </h1>
           <p className="mt-1 text-xs font-light text-white/50">
-            Dani &amp; Rika Wedding
+            Agus &amp; Aini Wedding
           </p>
           <a
             href="/"
