@@ -29,7 +29,7 @@ const GIFTS: GiftItem[] = [
     type: "E-Wallet",
     bank: "Dana",
     name: "Nur Aini",
-    number: "901542696786",
+    number: "085668979277",
   },
   {
     type: "Nomor Rekening",
