@@ -107,8 +107,8 @@ export function Cover({ mode = "cover", onOpen }: CoverProps) {
         <h1 className="anim-fade-down mt-4 font-script text-5xl leading-[1.15] text-white sm:text-6xl md:text-7xl [animation-delay:250ms]">
           Agus &amp; Aini
         </h1>
-        <p className="anim-fade-down mt-4 text-[11px] font-light tracking-[0.32em] uppercase text-white/85 sm:text-sm [animation-delay:400ms]">
-          Minggu, 10 Januari 2026
+        <p className="anim-fade-down mt-4 text-[9px] font-light tracking-[0.32em] uppercase text-white/85 sm:text-sm [animation-delay:400ms]">
+          Sabtu 12 Desember 2026
         </p>
       </header>
 
